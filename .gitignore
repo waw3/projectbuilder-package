@@ -58,3 +58,5 @@ fabric.properties
 ## Project Builder:
 
 /.idea/
+config.bat
+node_modules
